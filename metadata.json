@@ -1,0 +1,6 @@
+{
+  "name": "z9fohtv",
+  "description": "Live Kurdish, local, and sports TV channels streaming app",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

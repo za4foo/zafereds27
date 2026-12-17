@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">z9fohtv</string>
+    <string name="brand_subtitle">زافو تيڤي +</string>
+    <string name="search_hint">ل گەڕیانا کەناڵان...</string>
+    <string name="live_badge">ڕاستەوخۆ</string>
+    <string name="cat_all">هەمی</string>
+    <string name="cat_kurdish">کوردی</string>
+    <string name="cat_local">نافخۆیی</string>
+    <string name="cat_sports">وەرزشی</string>
+    <string name="cat_favorites">دڵخواز</string>
+    <string name="add_channel">زیادکرنا کەناڵی</string>
+    <string name="channel_name_hint">ناڤێ کەناڵی</string>
+    <string name="channel_url_hint">لینکێ پەخشێ (.m3u8)</string>
+    <string name="save">پاشەکەوتکرن</string>
+    <string name="cancel">هەڵوەشاندن</string>
+    <string name="retry">دووبارە تاقیکرنەوە</string>
+    <string name="stream_error">کێشەیەک د پەخشێ دا هەیە، هیڤیە دووبارە تاقی بکە</string>
+    <string name="buffering">چاڤەڕێ بە...</string>
+    <string name="empty_favorites">هیچ کەناڵەکێ دڵخواز نینە</string>
+    <string name="empty_search">هیچ کەناڵەک نەهاتە دیتن</string>
+</resources>

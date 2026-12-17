@@ -1,0 +1,107 @@
+{
+  "entities": {
+    "Channel": {
+      "title": "Channel",
+      "description": "A live TV stream channel managed by the app admin and streamed to signed-in users.",
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Channel display name in Latin/English."
+        },
+        "nameKu": {
+          "type": "string",
+          "description": "Channel display name in Kurdish."
+        },
+        "category": {
+          "type": "string",
+          "enum": ["KURDISH", "LOCAL", "SPORTS"],
+          "description": "Channel category."
+        },
+        "streamUrl": {
+          "type": "string",
+          "description": "Live HLS/HTTP stream URL."
+        },
+        "logoUrl": {
+          "type": "string",
+          "description": "Optional channel logo image URL."
+        },
+        "qualityBadge": {
+          "type": "string",
+          "description": "Stream quality badge (FHD, HD, 4K, LIVE)."
+        },
+        "tagline": {
+          "type": "string",
+          "description": "Short channel subtitle or description."
+        },
+        "accentColorHex": {
+          "type": "integer",
+          "description": "ARGB color integer for channel card styling."
+        },
+        "status": {
+          "type": "string",
+          "enum": ["published", "hidden"],
+          "description": "Publication visibility state."
+        },
+        "createdBy": {
+          "type": "string",
+          "description": "UID of the admin who created the channel."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Creation timestamp set via FieldValue.serverTimestamp()."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Last update timestamp set via FieldValue.serverTimestamp()."
+        }
+      },
+      "required": [
+        "name",
+        "nameKu",
+        "category",
+        "streamUrl",
+        "qualityBadge",
+        "tagline",
+        "accentColorHex",
+        "status",
+        "createdBy",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "Favorite": {
+      "title": "Favorite",
+      "description": "A user's favorited TV channel reference.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "Owner user UID."
+        },
+        "channelId": {
+          "type": "string",
+          "description": "Favorited channel ID."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Creation timestamp set via FieldValue.serverTimestamp()."
+        }
+      },
+      "required": ["userId", "channelId", "createdAt"]
+    }
+  },
+  "firestore": {
+    "/channels/{channelId}": {
+      "schema": { "$ref": "#/entities/Channel" },
+      "description": "Admin-managed live TV channels broadcast to all signed-in users."
+    },
+    "/users/{userId}/favorites/{channelId}": {
+      "schema": { "$ref": "#/entities/Favorite" },
+      "description": "Per-user saved favorite TV channels."
+    }
+  }
+}
